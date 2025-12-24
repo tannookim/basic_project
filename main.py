@@ -17,3 +17,7 @@ def step_one():
 @app.get("/two")
 def two():
     return {"step": "two"}
+
+@app.get("/three")
+def three():
+    return {"step": "three"}
