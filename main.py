@@ -9,3 +9,7 @@ app.mount("/view",StaticFiles(directory="view"),name="view")
 @app.get("/")
 def main():
     return RedirectResponse("/view/index.html")
+
+@app.get("/one")
+def step_one():
+    return {"step": "one"}
